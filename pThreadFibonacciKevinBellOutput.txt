@@ -1,0 +1,74 @@
+
+Welcome to the Pthreads homework, choose fib or name...
+
+Please enter your name: Kevin Bell
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? 1
+Hello there! My name is Kevin Bell.
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? 2
+
+Which Fibonacci number to compute (ex. F(2)=1): 0
+Invalid input. Please enter a positive integer.
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? 2
+
+Which Fibonacci number to compute (ex. F(2)=1): 5
+Fibonacci(5) = 5
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? 2
+
+Which Fibonacci number to compute (ex. F(2)=1): 53
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? 1
+Hello there! My name is Kevin Bell.
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? 2
+
+Which Fibonacci number to compute (ex. F(2)=1): 7
+
+
+Please choose from the following menu:
+         1 - Print the name
+         2 - Compute a Fibonacci number
+         3 - Exit the program
+
+                 Choice? Fibonacci(7) = 13
+3
+Bye, thanks for your time
